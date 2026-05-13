@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /tmp/design_extract)",
+      "Bash(tar -xf \"C:\\\\Users\\\\kasto\\\\.claude\\\\projects\\\\C--Users-kasto-Desktop--Projekte-next-aether-cloud-murmur\\\\b43e67f6-feab-4ca6-ab58-f8dec04f8aba\\\\tool-results\\\\design_extracted\" -C /tmp/design_extract)",
+      "Read(//tmp/**)",
+      "Bash(dir \"C:\\\\Users\\\\kasto\\\\Desktop\\\\_Projekte\\\\next-aether-cloud\\\\murmur\")"
+    ]
+  }
+}
